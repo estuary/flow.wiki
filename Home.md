@@ -1,13 +1,13 @@
 
-# Welcome to Flow!
+# Welcome to Estuary!
 
-[Estuary Flow](https://estuary.dev/) is a unified data platform: use pre-built pluggable connectors to quickly assemble pipelines, work with both real-time and batch data, and automatically evolve schemas as data changes.
+[Estuary](https://estuary.dev/) is the Right-Time Data Platform: use pre-built pluggable connectors to quickly assemble pipelines, work with both real-time and batch data, and automatically evolve schemas as data changes.
 
-While this wiki covers some Flow basics, you'll find the most comprehensive information on using Flow in our [docs](https://docs.estuary.dev/).
+While this wiki covers some basics, you'll find the most comprehensive information on using Estuary in our [docs](https://docs.estuary.dev/).
 
-## What Is Flow?
+## What Is Estuary?
 
-Estuary Flow supports flexible, yet simple, data movement for data your way.
+Estuary supports flexible, yet simple, data movement for data your way.
 
 * **Real-time:** Millisecond latency with CDC-powered captures and optimized materializations
 * **Batch:** Predictably sync data on your own schedule with options for faster syncs during defined timeframes
@@ -18,12 +18,12 @@ Estuary Flow supports flexible, yet simple, data movement for data your way.
 
 [Learn more about Estuary's features](https://estuary.dev/product/) and [how it stacks up against comparable solutions.](https://estuary.dev/etl-tools/)
 
-## How to Use Flow
+## How to Use Estuary
 
-You have options when using Flow. Estuary Flow comes with both [dashboard](https://dashboard.estuary.dev/)
+You have options when using Estuary. Estuary comes with both [dashboard](https://dashboard.estuary.dev/)
 and CLI components so you can manage pipelines through the UI or programmatically.
 
-The Flow service also comes with several [deployment options](https://estuary.dev/deployment-options/):
+The Estuary service also comes with several [deployment options](https://estuary.dev/deployment-options/):
 
 * **Public SaaS:** Fully managed by Estuary
 * **Private deployment:** Enhanced security with your own private data plane
@@ -31,15 +31,15 @@ The Flow service also comes with several [deployment options](https://estuary.de
 
 These options allow you to balance simplicity with customization and security.
 
-The Flow runtime is also available under a Business Source License.
+Estuary's runtime is also available under a Business Source License.
 See the [license](https://github.com/estuary/flow/blob/master/LICENSE-BSL) if you are interested in self-hosting.
 
 ## Set Up Your First Pipeline
 
-You can try out Estuary and [set up your first pipeline for free](https://dashboard.estuary.dev/register).
+You can try out Estuary and [set up your first Data Flow for free](https://dashboard.estuary.dev/register).
 When you register, you will set up your **tenant**, a unique namespace for your pipelines.
 
-Pipelines consist of several parts, which you can mix and match to form one-to-many or many-to-many connections:
+Data Flows consist of several parts, which you can mix and match to form one-to-many or many-to-many connections:
 
 * **Captures:** Captures discover data from source systems (databases, logs, SaaS systems, and more) and save them to durable data collections.
 * **Collections:** Centralized data collections representing a table, API responses, or other grouping of data. Can also be transformed into _derived_ collections.
@@ -61,30 +61,30 @@ For production use cases, you will likely want to switch to [your own storage bu
 
 ## About this Repository
 
-Most Estuary Flow users can manage their integrations and data movement through Estuary's hosted SaaS offering without digging into the underlying technical structure.
-However, reviewing Flow in GitHub may be of interest if you want to compare the technical architecture with other solutions or are considering self-hosting Flow following the BSL.
+Most Estuary users can manage their integrations and data movement through Estuary's hosted SaaS offering without digging into the underlying technical structure.
+However, reviewing Estuary in GitHub may be of interest if you want to compare the technical architecture with other solutions or are considering self-hosting Estuary following the BSL.
 
-This repository in particular forms the backbone of the Flow service and releases the `flowctl` CLI.
+This repository in particular forms the backbone of the Estuary service and releases the `flowctl` CLI.
 To help you navigate the `flow` repo, here are some files and directories of note:
 
 * [`CLAUDE.md`](https://github.com/estuary/flow/blob/master/CLAUDE.md): While intended to provide context for AI tools, this document is a swift overview of the repo and associated commands
-* [`control_plane_readme.md`](https://github.com/estuary/flow/blob/master/control_plane_readme.md): Describes components of Flow's control plane with tips for development
+* [`control_plane_readme.md`](https://github.com/estuary/flow/blob/master/control_plane_readme.md): Describes components of Estuary's control plane with tips for development
 * [`crates/`](https://github.com/estuary/flow/tree/master/crates): Rust crates that supply APIs, like `control-plane-api`, or provide packages, like `flow-web`
-* [`go/`](https://github.com/estuary/flow/tree/master/go): Integration code between Flow and Gazette
-* [`examples/`](https://github.com/estuary/flow/tree/master/examples): Examples on working with Flow, particularly around derivations and reductions
+* [`go/`](https://github.com/estuary/flow/tree/master/go): Integration code between Estuary and Gazette
+* [`examples/`](https://github.com/estuary/flow/tree/master/examples): Examples on working with Estuary, particularly around derivations and reductions
 * [`site/`](https://github.com/estuary/flow/tree/master/site): Documentation site (served at https://docs.estuary.dev/)
 
 You can find related code in these additional repos:
 
-* [`estuary/ui`](https://github.com/estuary/ui): UI for the Estuary Flow dashboard
+* [`estuary/ui`](https://github.com/estuary/ui): UI for the Estuary dashboard
 * [`estuary/connectors`](https://github.com/estuary/connectors): In-house capture and materialization connectors for databases, SaaS systems, blob storage, and more
-* [`gazette/core`](https://github.com/gazette/core): Underlying broker logic for Estuary Flow, allowing the service to mix real-time and batch data using durable journals
+* [`gazette/core`](https://github.com/gazette/core): Underlying broker logic for Estuary, allowing the service to mix real-time and batch data using durable journals
 
 ## Resources and Support
 
-You can learn more about Estuary Flow with these resources:
+You can learn more about Estuary with these resources:
 
-* [Estuary Flow Platform Documentation](https://docs.estuary.dev/)
+* [Estuary Platform Documentation](https://docs.estuary.dev/)
 * [Connector Reference Docs](https://docs.estuary.dev/reference/Connectors/)
 * [Estuary Blog](https://estuary.dev/blog/)
 * [Video Tutorials on YouTube](https://www.youtube.com/@estuarydev)
